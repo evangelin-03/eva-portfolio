@@ -1,0 +1,19 @@
+body {
+   margin: 0;
+   font-family: Arial, sans-serif;
+}
+
+.hero {
+    height: 100vh;
+    background-color: pink;
+    color: purple;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.about {
+    padding: 50px;
+   
+}
